@@ -7,7 +7,7 @@ public class primitive {
         double value = 3.23333;
         boolean isNumGreater = true;
         String name = "Sharanya";
-        num = 5;
+        num = 10;
         long pc = 75000000;
         short buds = 10500;
         byte wire = 120;
