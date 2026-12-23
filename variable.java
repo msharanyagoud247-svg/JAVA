@@ -2,7 +2,7 @@ public class variable {
     public static void main(String[] args){
         var number = 20;
         var num = 30;
-        var symbol = '@';
+        var symbol = '#';
         var name = "sharanya";
         var t = true;
         var pi = 3.14;
